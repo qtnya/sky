@@ -1,9 +1,8 @@
 /* i lov colors */
 
-
 :root {
   
-/* yelow */
+ /* yelow */
   
   --snavy:      #3f4b6e;
   --sgold:      #e8c547;
@@ -14,7 +13,7 @@
   --sbg:        #fafcff;
   --sline:      #3f4b6e;
 
-/* blu  */
+ /* blu  */
 
   --snavy:      #3f4a6e;
   --sgold:      #4c63e4;
@@ -25,16 +24,28 @@
   --sbg:        #fafcff;
   --sline:      #3f4b6e;
   
-/* kuze */
+ /* pink */
 
-  --navy:      #29201b;
-  --gold:      #e8c547;
-  --gold-soft: #f6e9b0;
+  --navy:      #2c0b16;
+  --gold:      #e8475c;
+  --gold-soft: #ffbfc7;
   --gray:      #8b8b8b;
   --dark-gray: #383838;
-  --red:       #b5294a;
-  --bg:        #fffbfa;
-  --line:      #3b1b0e;
+  --red:       #070808;
+  --bg:        #fff7fd;
+  --line:      #3b0e1d;
+
+
+  /* kuze */
+
+  --snavy:      #29201b;
+  --sgold:      #e8c547;
+  --sgold-soft: #f6e9b0;
+  --sgray:      #8b8b8b;
+  --sdark-gray: #383838;
+  --sred:       #b5294a;
+  --sbg:        #fffbfa;
+  --sline:      #3b1b0e;
 
 }
 
