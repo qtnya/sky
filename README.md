@@ -2,36 +2,34 @@
 
 # **[*skyplead*](https://skyplead.xyz)**
 
-*my websitee :3 **(cool version)***
+*my websitee yay yay*
 
 </div>
 
 ---
 
-<h2 align="center"> ┌── tree of the repo ──┐ </h2>
+<h2 align="center"> ┌── tree of the repo yayayay ──┐ </h2>
 
 ```
-sky
+sky/
 ├── public
-│   ├── favicon.ico
-│   ├── fts                                    # fonts (mostly unused)
-│   │   ├── MDIO-BoldItalic.ttf
-│   │   ├── MDIO-Bold.ttf
-│   │   ├── MDIO-Italic.ttf
-│   │   ├── MDIO-Light.ttf
-│   │   └── MDIO-Regular.ttf
-│   ├── index.html
-│   ├── site.webmanifest
-│   ├── src                                    # the icons
-│   │   ├── icon
-│   │   │   ├── android-chrome-192x192.png
-│   │   │   └── apple-touch-icon.png
-│   │   └── pfp.png
-│   ├── style.css
-│   └── why                                    # the "why" section
-│       ├── dontyou.jpg
-│       ├── index.html
-│       ├── why.css
-│       └── why.jpg
+│   ├── blackspace                  # blackspace
+│   │   ├── favicon.ico
+│   │   ├── index.html
+│   │   ├── mewo.css
+│   │   └── mewo(...).png
+│   ├── bunny.css
+│   ├── favicon.ico
+│   ├── fts                         # fonts (unused bloat)
+│   │   └── MDIO(...).ttf
+│   ├── index.html
+│   ├── site.webmanifest
+│   └── src                         # icons & images
+│       ├── icon
+│       │   ├── *.png
+│       │   └── blackspace
+│       │       └── *.png
+│       └── *.png
+├── README.md                       # you are here
 └── wrangler.jsonc
 ```
