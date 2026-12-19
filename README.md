@@ -8,7 +8,7 @@
 
 ---
 
-<h2 align="center"> ┌── tree of the repo yayayay ──┐ </h2>
+<h2 align="center"> ┌── website tree yayieyay ──┐ </h2>
 
 ```
 sky/

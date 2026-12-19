@@ -2,7 +2,19 @@
 
 :root {
   
- /* yelow */
+  /* red */
+
+  --navy:      #500000;
+  --gold:      #ff000d;
+  --gold-soft: #ffd7d7;
+  --gray:      #8b8b8b;
+  --dark-gray: #383838;
+  --red:       #b5294a;
+  --bg:        #fffcfc;
+  --line:      #aa1616;
+
+ 
+  /* yelow */
   
   --snavy:      #3f4b6e;
   --sgold:      #e8c547;
@@ -26,14 +38,14 @@
   
  /* pink */
 
-  --navy:      #2c0b16;
-  --gold:      #e8475c;
-  --gold-soft: #ffbfc7;
-  --gray:      #8b8b8b;
-  --dark-gray: #383838;
-  --red:       #070808;
-  --bg:        #fff7fd;
-  --line:      #3b0e1d;
+  --snavy:      #2c0b16;
+  --sgold:      #e8475c;
+  --sgold-soft: #ffbfc7;
+  --sgray:      #8b8b8b;
+  --sdark-gray: #383838;
+  --sred:       #070808;
+  --sbg:        #fff7fd;
+  --sline:      #3b0e1d;
 
 
   /* kuze */
