@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000000;
+  margin: 0;
+}
+
+div {
+  display: grid;
+  place-items: center;
+  min-height: 95dvh;
+}
+
+div img {
+  grid-area: 1 / 1;
+}
+
+.mewo {
+  width: 50%;
+  height: auto;
+}
+
+.mewocat {
+  padding-bottom: 10rem;
+  width: 10%;
+  height: auto;
+  z-index: 1;
+}
+
+@media (max-width: 800px) {
+  .mewo { width: 100%; }
+  .mewocat { width: 30%; }
+}
